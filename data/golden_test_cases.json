@@ -1,0 +1,49 @@
+{
+  "golden_datasets": [
+    {
+      "requirement_id": "REQ001",
+      "module": "Login",
+      "expected_scenarios": [
+        "Valid login",
+        "Invalid username",
+        "Invalid password"
+      ],
+      "generated_scenarios": [
+        "Valid login",
+        "Invalid username",
+        "Invalid password",
+        "Empty username",
+        "Empty password"
+      ]
+    },
+    {
+      "requirement_id": "REQ002",
+      "module": "Shopping Cart",
+      "expected_scenarios": [
+        "Add product",
+        "Update quantity",
+        "Remove product",
+        "View cart total"
+      ],
+      "generated_scenarios": [
+        "Add product",
+        "Update quantity",
+        "View cart total"
+      ]
+    },
+    {
+      "requirement_id": "REQ003",
+      "module": "Bank Transfer",
+      "expected_scenarios": [
+        "Successful transfer",
+        "Zero amount",
+        "Insufficient balance"
+      ],
+      "generated_scenarios": [
+        "Successful transfer",
+        "Zero amount",
+        "Insufficient balance"
+      ]
+    }
+  ]
+}

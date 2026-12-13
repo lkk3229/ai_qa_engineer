@@ -1,80 +1,118 @@
 import json
-from ollama import chat
+import time
+
+from app.logger_config import logger
+from app.prompt_manager import build_test_case_prompt
+from app.ollama_client import chat_with_retry
+from app.exceptions import LLMInvalidResponseError
 
 
-def generate_test_cases(requirement: str) -> dict:
+def generate_test_cases(
+    requirement: str,
+    count: int = 5,
+    max_validation_retries: int = 2
+) -> dict:
 
-    # Validate input
-    if not requirement or not requirement.strip():
-        raise ValueError("Requirement cannot be empty")
+    if (
+        type(max_validation_retries) is not int
+        or max_validation_retries < 0
+    ):
+        raise ValueError(
+            "max_validation_retries must be non-negative"
+        )
 
-    # Prepare prompt
-    prompt = f"""
-    You are a Senior QA Engineer.
-
-    Generate exactly 5 software test cases
-    for the following requirement:
-
-    {requirement}
-
-    Requirements:
-    - Include positive and negative scenarios.
-    - Generate unique test case IDs.
-    - Provide clear test steps.
-    - Provide expected results.
-    - Do not invent application behavior.
-
-    Return a JSON object with this structure:
-
-    {{
-        "test_cases": [
-            {{
-                "test_case_id": "TC001",
-                "scenario": "Valid login",
-                "test_type": "positive",
-                "steps": [
-                    "Enter valid username",
-                    "Enter valid password",
-                    "Click Login"
-                ],
-                "expected_result": "Login successful"
-            }}
-        ]
-    }}
-    """
-
-    # Call Ollama
-    response = chat(
-        model="llama3.2",
-        messages=[
-            {
-                "role": "user",
-                "content": prompt
-            }
-        ],
-        format="json"
+    prompt = build_test_case_prompt(
+        requirement=requirement,
+        count=count
     )
 
-    # Extract response
-    result = response.message.content
+    start_time = time.perf_counter()
 
-    if not result or not result.strip():
-        raise ValueError("LLM returned an empty response")
+    logger.info(
+        "Test generation started | count=%s",
+        count
+    )
 
-    # Convert JSON string to Python dictionary
-    try:
-        test_cases = json.loads(result)
+    last_error = None
 
-    except json.JSONDecodeError as error:
-        raise ValueError(
-            "LLM returned invalid JSON"
-        ) from error
+    for attempt in range(max_validation_retries + 1):
 
-    validate_test_cases(test_cases)
+        logger.info(
+            "Generation attempt %s/%s",
+            attempt + 1,
+            max_validation_retries + 1
+        )
 
-    return test_cases
+        try:
 
-def validate_test_cases(data: dict) -> bool:
+            result = chat_with_retry(prompt)
+
+            test_cases = json.loads(result)
+
+            validate_test_cases(
+                test_cases,
+                expected_count=count
+            )
+
+            elapsed = time.perf_counter() - start_time
+
+            logger.info(
+                "Test generation successful | "
+                "attempt=%s | duration=%.3f seconds",
+                attempt + 1,
+                elapsed
+            )
+
+            return test_cases
+
+        except (json.JSONDecodeError, ValueError) as error:
+
+            last_error = error
+
+            logger.warning(
+                "Response validation failed | "
+                "attempt=%s | error=%s",
+                attempt + 1,
+                type(error).__name__
+            )
+
+            if attempt < max_validation_retries:
+
+                prompt = (
+                    build_test_case_prompt(
+                        requirement=requirement,
+                        count=count
+                    )
+                    + "\n\nIMPORTANT CORRECTION:\n"
+                    + "Your previous response failed validation.\n"
+                    + f"Validation error: {error}\n"
+                    + "Regenerate the complete JSON response.\n"
+                    + f"Generate exactly {count} test cases.\n"
+                    + "Include at least one positive scenario.\n"
+                    + "Include at least one negative scenario.\n"
+                    + "Follow all required JSON fields."
+                )
+
+    elapsed = time.perf_counter() - start_time
+
+    logger.error(
+        "Test generation failed | "
+        "attempts=%s | duration=%.3f seconds",
+        max_validation_retries + 1,
+        elapsed
+    )
+
+    raise LLMInvalidResponseError(
+        f"AI response validation failed after "
+        f"{max_validation_retries + 1} attempts: "
+        f"{last_error}"
+    )
+    
+def validate_test_cases(
+    data: dict,
+    expected_count: int = 5
+) -> bool:
+
 
     if not isinstance(data, dict):
         raise ValueError("Response must be a JSON object")
@@ -87,8 +125,10 @@ def validate_test_cases(data: dict) -> bool:
     if not isinstance(test_cases, list):
         raise ValueError("test_cases must be a list")
 
-    if len(test_cases) != 5:
-        raise ValueError("Exactly 5 test cases are required")
+    if len(test_cases) != expected_count:
+        raise ValueError(
+        f"Exactly {expected_count} test cases are required"
+    )
 
     required_fields = [
         "test_case_id",
@@ -156,10 +196,19 @@ def validate_test_cases(data: dict) -> bool:
 if __name__ == "__main__":
 
     requirement = """
-    User should be able to log in
-    using a valid username and password.
+    An e-commerce application allows customers
+    to add products to their shopping cart.
+
+    Customers can:
+    1. Add a product.
+    2. Update product quantity.
+    3. Remove a product.
+    4. View the cart total.
     """
 
-    result = generate_test_cases(requirement)
+    result = generate_test_cases(
+        requirement=requirement,
+        count=5
+    )
 
     print(json.dumps(result, indent=4))

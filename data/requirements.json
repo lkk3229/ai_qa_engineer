@@ -1,0 +1,59 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "REQ001",
+      "module": "Login",
+      "description": "A registered user can log in using a valid username and password. Invalid credentials must be rejected.",
+      "test_case_count": 5,
+      "expected_scenarios": [
+        "Valid login",
+        "Invalid username",
+        "Invalid password"
+      ]
+    },
+    {
+      "requirement_id": "REQ002",
+      "module": "Shopping Cart",
+      "description": "Customers can add products to the shopping cart, update product quantities, remove products, and view the cart total.",
+      "test_case_count": 5,
+      "expected_scenarios": [
+        "Add product",
+        "Update quantity",
+        "Remove product",
+        "View cart total"
+      ]
+    },
+    {
+      "requirement_id": "REQ003",
+      "module": "Bank Transfer",
+      "description": "Customers can transfer money between bank accounts. The transfer amount must be greater than zero. Transfers exceeding the available balance must be rejected.",
+      "test_case_count": 5,
+      "expected_scenarios": [
+        "Successful transfer",
+        "Zero amount",
+        "Insufficient balance"
+      ]
+    },
+    {
+      "requirement_id": "REQ004",
+      "module": "Password Reset",
+      "description": "A registered user can request a password reset using their registered email address.",
+      "test_case_count": 5,
+      "expected_scenarios": [
+        "Registered email",
+        "Unregistered email"
+      ]
+    },
+    {
+      "requirement_id": "REQ005",
+      "module": "REST API",
+      "description": "The API allows clients to retrieve an existing customer record using a valid customer ID. Requests for nonexistent customer IDs must return HTTP 404.",
+      "test_case_count": 5,
+      "expected_scenarios": [
+        "Valid customer ID",
+        "Nonexistent customer ID",
+        "HTTP 404"
+      ]
+    }
+  ]
+}

@@ -1,36 +1,13 @@
 import pytest
 import json
 from unittest.mock import patch, MagicMock
+from app.exceptions import LLMInvalidResponseError
+
 
 from app.case_generator import (
     generate_test_cases,
     validate_test_cases
 )
-
-
-@pytest.fixture
-def valid_test_cases():
-
-    cases = []
-
-    for i in range(1, 6):
-
-        cases.append({
-            "test_case_id": f"TC{i:03}",
-            "scenario": f"Login scenario {i}",
-            "test_type": (
-                "positive" if i == 1 else "negative"
-            ),
-            "steps": [
-                "Open login page",
-                "Enter credentials",
-                "Click Login"
-            ],
-            "expected_result": "Expected login behavior"
-        })
-
-    return {"test_cases": cases}
-
 
 def test_valid_test_cases(valid_test_cases):
 
@@ -75,14 +52,10 @@ def test_missing_negative_scenario(valid_test_cases):
     with pytest.raises(ValueError):
         validate_test_cases(valid_test_cases)
         
-@patch("app.case_generator.chat")
+@patch("app.case_generator.chat_with_retry")
 def test_generate_test_cases(mock_chat, valid_test_cases):
 
-    mock_response = MagicMock()
-
-    mock_response.message.content = json.dumps(valid_test_cases)
-
-    mock_chat.return_value = mock_response
+    mock_chat.return_value = json.dumps(valid_test_cases)
 
     result = generate_test_cases(
         "Generate login test cases"
@@ -93,3 +66,22 @@ def test_generate_test_cases(mock_chat, valid_test_cases):
     assert validate_test_cases(result) is True
 
     mock_chat.assert_called_once()
+    
+@patch("app.case_generator.chat_with_retry")
+def test_validation_retries_exhausted(mock_chat):
+
+    mock_chat.return_value = json.dumps({
+        "test_cases": []
+    })
+
+    with pytest.raises(
+        LLMInvalidResponseError,
+        match="validation failed after 3 attempts"
+    ):
+        generate_test_cases(
+            requirement="Generate login test cases",
+            count=5,
+            max_validation_retries=2
+        )
+
+    assert mock_chat.call_count == 3

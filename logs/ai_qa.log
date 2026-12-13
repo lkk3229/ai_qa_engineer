@@ -1,0 +1,509 @@
+2026-12-13 18:50:28,040 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,040 | INFO | ai_qa_engineer | Ollama request successful | model=llama3.2
+2026-12-13 18:50:28,042 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,042 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 18:50:28,043 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,044 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 18:50:28,045 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,045 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 18:50:28,045 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:28,046 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=llama3.2
+2026-12-13 18:50:28,046 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 18:50:28,046 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:28,046 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=llama3.2
+2026-12-13 18:50:28,046 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 18:50:28,047 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,047 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 18:50:28,047 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:28,047 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=llama3.2
+2026-12-13 18:50:28,047 | INFO | ai_qa_engineer | Ollama request successful | model=llama3.2
+2026-12-13 18:50:28,049 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:28,049 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 18:50:28,060 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:28,060 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:28,060 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 18:50:28,060 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:28,061 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 18:50:28,061 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 18:50:28,061 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 18:50:28,061 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 18:50:28,063 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:28,063 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:28,063 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 18:50:28,063 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:28,063 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 18:50:28,063 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 18:50:28,063 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 18:50:28,063 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 18:50:28,065 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:28,065 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:28,065 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 18:50:28,065 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:28,065 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.000 seconds
+2026-12-13 18:50:38,070 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:38,070 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:38,071 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 18:50:38,073 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:38,073 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:38,074 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 18:50:38,074 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:38,074 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 18:50:38,075 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 18:50:38,075 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 18:50:38,075 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.002 seconds
+2026-12-13 18:50:38,155 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,155 | INFO | ai_qa_engineer | Ollama request successful | model=llama3.2
+2026-12-13 18:50:38,156 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,156 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 18:50:38,158 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,158 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 18:50:38,162 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,162 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 18:50:38,162 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:38,163 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=llama3.2
+2026-12-13 18:50:38,163 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 18:50:38,163 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:38,163 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=llama3.2
+2026-12-13 18:50:38,163 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 18:50:38,165 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,165 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 18:50:38,165 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 18:50:38,165 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=llama3.2
+2026-12-13 18:50:38,165 | INFO | ai_qa_engineer | Ollama request successful | model=llama3.2
+2026-12-13 18:50:38,167 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:38,167 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 18:50:38,168 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:38,168 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:38,168 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 18:50:38,168 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:38,168 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 18:50:38,169 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 18:50:38,169 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 18:50:38,169 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 18:50:38,170 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:38,171 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:38,171 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 18:50:38,171 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:38,171 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 18:50:38,172 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 18:50:38,172 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 18:50:38,172 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 18:50:38,174 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:38,174 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:38,174 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 18:50:38,174 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 18:50:38,175 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.001 seconds
+2026-12-13 18:50:47,127 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:50:47,127 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:50:47,134 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=llama3.2
+2026-12-13 18:50:47,158 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 18:55:31,666 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 18:55:31,667 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 18:55:31,672 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:00:14,685 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:00:14,686 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:00:14,691 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:02:14,711 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:02:14,711 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:02:15,712 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:05:18,192 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:05:18,193 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:05:18,201 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:10:18,218 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:10:18,219 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:10:19,220 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:15:18,869 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:15:18,870 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 19:15:18,871 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:15:18,877 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:20:18,892 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:20:18,893 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:20:19,894 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:25:19,908 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 19:25:19,908 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:25:21,909 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 19:34:35,527 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:34:35,528 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:34:35,534 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:35:28,077 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:35:28,077 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=52.550 seconds
+2026-12-13 19:36:05,139 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:36:05,140 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:36:05,140 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 19:36:05,141 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:36:05,142 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:36:05,142 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:36:05,142 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:36:05,143 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 19:36:05,143 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:36:05,143 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 19:36:05,143 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.002 seconds
+2026-12-13 19:36:05,230 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,230 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:36:05,233 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,233 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 19:36:05,234 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,234 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 19:36:05,240 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,240 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:36:05,240 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:36:05,240 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,240 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 19:36:05,240 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:36:05,240 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,240 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 19:36:05,243 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,243 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:36:05,243 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:36:05,243 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,243 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:36:05,245 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:36:05,245 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 19:36:05,246 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:36:05,247 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:36:05,247 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 19:36:05,247 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:36:05,247 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 19:36:05,247 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:36:05,247 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 19:36:05,247 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 19:36:05,250 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:36:05,250 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:36:05,250 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:36:05,250 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:36:05,250 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 19:36:05,251 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:36:05,251 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 19:36:05,251 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 19:36:05,253 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:36:05,253 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:36:05,253 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:36:05,254 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:36:05,254 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.001 seconds
+2026-12-13 19:37:31,882 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:31,882 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:31,883 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 19:37:31,885 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:37:31,885 | ERROR | ai_qa_engineer | Test generation failed | attempts=1 | duration=0.000 seconds
+2026-12-13 19:37:31,887 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:31,887 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:31,888 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=2.500 seconds
+2026-12-13 19:37:42,658 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,659 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,659 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 19:37:42,662 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,663 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,664 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:37:42,665 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:37:42,665 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 19:37:42,666 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:37:42,667 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 19:37:42,667 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.005 seconds
+2026-12-13 19:37:42,740 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,740 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,741 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 19:37:42,745 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:37:42,746 | ERROR | ai_qa_engineer | Test generation failed | attempts=1 | duration=0.001 seconds
+2026-12-13 19:37:42,749 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,749 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,750 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=2.500 seconds
+2026-12-13 19:37:42,775 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,776 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:37:42,778 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,779 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 19:37:42,792 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,794 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 19:37:42,803 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,803 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:37:42,804 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:37:42,804 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,805 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 19:37:42,806 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:37:42,806 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,806 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 19:37:42,814 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,814 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 19:37:42,814 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 19:37:42,814 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,815 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 19:37:42,818 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 19:37:42,818 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 19:37:42,821 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,822 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,822 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 19:37:42,823 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:37:42,823 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 19:37:42,824 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:37:42,824 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 19:37:42,824 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.003 seconds
+2026-12-13 19:37:42,829 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,829 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,829 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:37:42,829 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:37:42,829 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 19:37:42,830 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 19:37:42,830 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 19:37:42,830 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 19:37:42,835 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 19:37:42,835 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 19:37:42,835 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 19:37:42,835 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 19:37:42,835 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.001 seconds
+2026-12-13 20:10:30,406 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:10:30,407 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:10:30,407 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:10:30,410 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:10:30,410 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:10:30,410 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:10:30,412 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:10:30,412 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:10:30,412 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:10:30,414 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:10:30,414 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:10:30,415 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:10:30,419 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:10:30,419 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:10:30,420 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:15:57,226 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:15:57,227 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:15:57,227 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:15:57,230 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:15:57,230 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:15:57,230 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:15:57,232 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:15:57,232 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:15:57,232 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:15:57,235 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:15:57,235 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:15:57,235 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:15:57,239 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:15:57,239 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:15:57,239 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,838 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,839 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,839 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,840 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,840 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,841 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:16:09,841 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:16:09,841 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:16:09,841 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:16:09,841 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:16:09,841 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:16:09,851 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,851 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,851 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,854 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,854 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,854 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,856 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,856 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,856 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,857 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,857 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,857 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,859 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,859 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,860 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,931 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,931 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,931 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:16:09,933 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:16:09,934 | ERROR | ai_qa_engineer | Test generation failed | attempts=1 | duration=0.000 seconds
+2026-12-13 20:16:09,936 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,937 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,937 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=2.500 seconds
+2026-12-13 20:16:09,958 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,958 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:16:09,960 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,960 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 20:16:09,961 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,962 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 20:16:09,963 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,963 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:16:09,963 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:16:09,963 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,964 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 20:16:09,964 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:16:09,964 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,964 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 20:16:09,966 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,966 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:16:09,966 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:16:09,966 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,966 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:16:09,968 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:16:09,968 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 20:16:09,971 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,971 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,971 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 20:16:09,971 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:16:09,971 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 20:16:09,972 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:16:09,972 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 20:16:09,972 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:16:09,973 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,974 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,974 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:16:09,974 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:16:09,974 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:16:09,974 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:16:09,974 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:16:09,974 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:16:09,976 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:16:09,976 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:16:09,976 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:16:09,977 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:16:09,977 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.001 seconds
+2026-12-13 20:31:17,264 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,265 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,265 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,268 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,268 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,268 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:31:17,269 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:31:17,269 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:31:17,269 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:31:17,270 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:31:17,270 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.002 seconds
+2026-12-13 20:31:17,281 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,282 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,282 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,284 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,284 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,284 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,286 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,286 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,287 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,288 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,288 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,289 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,291 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,292 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,292 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,366 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,367 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,367 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:31:17,369 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:31:17,369 | ERROR | ai_qa_engineer | Test generation failed | attempts=1 | duration=0.000 seconds
+2026-12-13 20:31:17,371 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,371 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,371 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=2.500 seconds
+2026-12-13 20:31:17,401 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,402 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:31:17,404 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,404 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 20:31:17,406 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,406 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 20:31:17,408 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,408 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:31:17,409 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:31:17,409 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,409 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 20:31:17,409 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:31:17,409 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,409 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 20:31:17,412 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,412 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:31:17,412 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:31:17,413 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,413 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:31:17,414 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:31:17,414 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 20:31:17,416 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,416 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,416 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 20:31:17,416 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:31:17,416 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 20:31:17,416 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:31:17,417 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 20:31:17,417 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:31:17,418 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,418 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,418 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:31:17,418 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:31:17,418 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:31:17,419 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:31:17,419 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:31:17,419 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:31:17,420 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:31:17,420 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:31:17,420 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:31:17,421 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:31:17,421 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.000 seconds
+2026-12-13 20:32:11,724 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,724 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,725 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.001 seconds
+2026-12-13 20:32:11,727 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,728 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,728 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:32:11,729 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:32:11,729 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:32:11,729 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:32:11,730 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:32:11,730 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.003 seconds
+2026-12-13 20:32:11,739 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,739 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,739 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,741 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,741 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,741 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,744 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,744 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,744 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,746 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,746 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,746 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,747 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,747 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,747 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,815 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,815 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,815 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=0.000 seconds
+2026-12-13 20:32:11,817 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:32:11,817 | ERROR | ai_qa_engineer | Test generation failed | attempts=1 | duration=0.000 seconds
+2026-12-13 20:32:11,819 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,819 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,819 | INFO | ai_qa_engineer | Test generation successful | attempt=1 | duration=2.500 seconds
+2026-12-13 20:32:11,850 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,850 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:32:11,851 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,851 | ERROR | ai_qa_engineer | Cannot connect to Ollama | attempt=1
+2026-12-13 20:32:11,853 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,853 | WARNING | ai_qa_engineer | Ollama API error | status=404 | attempt=1
+2026-12-13 20:32:11,854 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,854 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:32:11,854 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:32:11,854 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,854 | WARNING | ai_qa_engineer | Ollama timeout | attempt=2
+2026-12-13 20:32:11,855 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:32:11,855 | INFO | ai_qa_engineer | Ollama request attempt 3/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,855 | WARNING | ai_qa_engineer | Ollama timeout | attempt=3
+2026-12-13 20:32:11,857 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,857 | WARNING | ai_qa_engineer | Ollama timeout | attempt=1
+2026-12-13 20:32:11,857 | INFO | ai_qa_engineer | Retrying after timeout...
+2026-12-13 20:32:11,857 | INFO | ai_qa_engineer | Ollama request attempt 2/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,857 | INFO | ai_qa_engineer | Ollama request successful | model=qwen3.5:4b
+2026-12-13 20:32:11,859 | INFO | ai_qa_engineer | Ollama request attempt 1/3 | model=qwen3.5:4b
+2026-12-13 20:32:11,860 | WARNING | ai_qa_engineer | Ollama API error | status=400 | attempt=1
+2026-12-13 20:32:11,862 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,862 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,862 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=JSONDecodeError
+2026-12-13 20:32:11,862 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:32:11,862 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=JSONDecodeError
+2026-12-13 20:32:11,863 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:32:11,863 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=JSONDecodeError
+2026-12-13 20:32:11,863 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:32:11,865 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,865 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,865 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:32:11,865 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:32:11,865 | WARNING | ai_qa_engineer | Response validation failed | attempt=2 | error=ValueError
+2026-12-13 20:32:11,865 | INFO | ai_qa_engineer | Generation attempt 3/3
+2026-12-13 20:32:11,865 | WARNING | ai_qa_engineer | Response validation failed | attempt=3 | error=ValueError
+2026-12-13 20:32:11,865 | ERROR | ai_qa_engineer | Test generation failed | attempts=3 | duration=0.001 seconds
+2026-12-13 20:32:11,867 | INFO | ai_qa_engineer | Test generation started | count=5
+2026-12-13 20:32:11,867 | INFO | ai_qa_engineer | Generation attempt 1/3
+2026-12-13 20:32:11,867 | WARNING | ai_qa_engineer | Response validation failed | attempt=1 | error=ValueError
+2026-12-13 20:32:11,867 | INFO | ai_qa_engineer | Generation attempt 2/3
+2026-12-13 20:32:11,868 | INFO | ai_qa_engineer | Test generation successful | attempt=2 | duration=0.001 seconds
